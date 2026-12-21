@@ -1,0 +1,12 @@
+{
+  "name": "perpustakaan",
+  "private": true,
+  "type": "module",
+  "description": "Sirkulasi perpustakaan komunitas (Laravel). Node hanya dipakai untuk membangun CSS.",
+  "scripts": {
+    "build": "node tools/build-css.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.3.3"
+  }
+}

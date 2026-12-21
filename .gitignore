@@ -1,0 +1,15 @@
+/vendor/
+/node_modules/
+.env
+/storage/data/
+/storage/logs/
+/storage/backup/
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/bootstrap/cache/*.php
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.phpunit.result.cache
